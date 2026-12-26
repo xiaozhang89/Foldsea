@@ -1,0 +1,54 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Games",
+  "Description": "Foldsea | A gravity-folding paper sky runner.",
+  "Plugins": [
+    {
+      "Name": "ProceduralMeshComponent",
+      "Enabled": true
+    },
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "EnhancedInput",
+      "Enabled": true
+    },
+    {
+      "Name": "XInputDevice",
+      "Enabled": true
+    },
+    {
+      "Name": "WindowsDeviceProfileSelector",
+      "Enabled": true
+    },
+    {
+      "Enabled": true,
+      "Name": "Cascade"
+    },
+    {
+      "Enabled": true,
+      "Name": "ACLPlugin"
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "Foldrunner",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "DisableEnginePluginsByDefault": true
+}
